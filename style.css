@@ -1,0 +1,79 @@
+/* Basic styles will go here */
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+#home {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+}
+
+#home img {
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#skills .card,
+#projects .card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+#skills .card:hover,
+#projects .card:hover {
+    transform: translateY(-5px);
+}
+
+.btn-primary {
+    background-color: #6a11cb;
+    border-color: #6a11cb;
+}
+
+.btn-primary:hover {
+    background-color: #2575fc;
+    border-color: #2575fc;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #5a6268;
+}
+
+.profile-img {
+    z-index: 1;
+    position: relative;
+}
+
+.rectangle-bar {
+    position: absolute;
+    width: 80%;
+    height: 100%;
+    background-color: #6a11cb;
+    top: -20px;
+    left: 20%;
+    border-radius: 10px;
+    z-index: 0;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
